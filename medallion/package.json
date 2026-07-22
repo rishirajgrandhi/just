@@ -1,0 +1,19 @@
+{
+  "name": "medallion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Example medallion (bronze/silver/gold) lakehouse pipeline for the FC Cincinnati stadium CRM API",
+  "scripts": {
+    "pipeline": "tsx src/pipeline.ts",
+    "bronze": "tsx src/pipeline.ts bronze",
+    "silver": "tsx src/pipeline.ts silver",
+    "gold": "tsx src/pipeline.ts gold",
+    "clean": "rm -rf data/bronze data/silver data/gold",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
